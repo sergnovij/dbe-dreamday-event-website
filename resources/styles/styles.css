@@ -257,7 +257,7 @@ footer img{
     }
 
     p.logo {
-        font-size: 1.5em;
+        font-size: 1.4em;
     }
 
     #about-content, .service, 
@@ -277,6 +277,10 @@ footer img{
         display: none;
     }
 
+    #location img {
+        aspect-ratio: 11/6;
+    }
+
     div#contact-content {
         row-gap: 3rem;
     }
@@ -289,6 +293,10 @@ footer img{
 @media (min-width: 960px) {
     body {
         font-size: 1.5rem;
+    }
+
+    h1 {
+        font-size: 1.15em;
     }
 }
 
