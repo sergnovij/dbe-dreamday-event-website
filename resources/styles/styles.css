@@ -12,6 +12,11 @@ h1, h2, h3, h4{
     margin: 0;
 }
 
+h1{
+    color: #9f7ab0;
+    font-size: 1.4em;
+}
+
 h2{
     text-align: center;
     color: #9f7ab0;
@@ -31,7 +36,7 @@ img {
 /* Header styles */
 header{
     background-color: #eae8ec;
-    padding: 0 var(--side-padding);
+    padding: 0.7em var(--side-padding);
 }
 
 #nav-menu {
@@ -39,12 +44,6 @@ header{
     justify-content: space-between;
     flex-direction: row;
     align-items: center;
-}
-
-.logo{
-    font-weight: bold;
-    font-size: 1.1em;
-    color: #9f7ab0;
 }
 
 ul.nav-links {
@@ -60,6 +59,10 @@ ul.nav-links {
     margin: 0;
     font-weight: 500;
     font-size: 0.75em;
+}
+
+#nav-menu li:hover {
+    transform: scale(1.05);
 }
 
 header img{
@@ -94,6 +97,12 @@ header img{
     justify-content: center;
     align-items: center;
     text-align: center;
+}
+
+.motto{
+    font-weight: bold;
+    font-size: 2.5em;
+    margin: 0.4em;
 }
 
 /* About us styles */
@@ -141,11 +150,11 @@ header img{
     align-items: center;
 }
 
-#location iframe{
-    padding: 1.2em 0 0 0;
+#location img{
     width: 100%;
+    border: 1px solid #cfcaca;
+    margin-top: 1.2em;
     aspect-ratio: 11 / 4;
-    border: 0;
 }
 
 /* Contact styles */
@@ -218,6 +227,12 @@ footer{
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.logo{
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #9f7ab0;
 }
 
 footer img{
