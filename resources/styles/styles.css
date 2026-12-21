@@ -105,6 +105,12 @@ header img{
     margin: 0.4em;
 }
 
+.motto{
+    font-weight: bold;
+    font-size: 2.5em;
+    margin: 0.4em;
+}
+
 /* About us styles */
 #about-us{
     background-color: #eae8ec;
